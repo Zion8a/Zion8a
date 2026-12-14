@@ -1,190 +1,131 @@
-# Hi, I'm Johan 👋
+# Hi, I'm Johan Larsson
 
-Software Testing student in Stockholm, developing toward Quality Engineering with a focus on test design, test automation, system quality and critical use of AI.
+**Software Testing Student · Quality Engineering · Test Automation · AI Evaluation**
 
-I build practical, reviewable projects where quality is demonstrated through testing, documented decisions, verification, measured results and known limitations.
+Stockholm, Sweden | Looking for a LIA internship from May 2027
 
-My current main projects are Project Compass and Evidence Transcriber.
+Before moving into software testing, I worked with sports development, project management, coaching and education. I've also sailed professionally and coached competitive climbers.
 
----
+Much of that experience involved observing, questioning assumptions, understanding risks and finding ways to improve things.
 
-## What I focus on
+Today, I'm studying software testing at EC Utbildning in Stockholm, with graduation planned for 2028.
 
-- Quality Engineering: product risk, user flows, traceability and verification
-- Test design: boundary values, equivalence partitioning, exploratory testing and regression
-- Test automation: Playwright end-to-end testing and reliable CI execution
-- API testing: HTTP/API verification with Postman and Newman
-- Engineering foundations: TypeScript, Git/GitHub, CI/CD, data persistence and debugging
-- AI-assisted QA: using AI for analysis and implementation support, with human review and verification
-- Documentation and evidence: test results, technical decisions, limitations and reproducible project notes
----
+I'm particularly interested in what happens when traditional software, AI, automation and human decision-making become part of the same system.
 
-## Featured projects
+## Selected projects
 
-### Project Compass
+### Bidragsassistenten — Testing an AI assistant
 
-[Repository](https://github.com/Zion8a/project-compass) · [Live demo](https://project-compass-seven.vercel.app/)
+[Repository](https://github.com/Zion8a/bidragsassistenten) | [Evaluation report (Swedish)](https://github.com/Zion8a/bidragsassistenten/blob/main/rapporter/RAPPORT-app0.2.md)
 
-Project Compass is a project clarity and project management MVP built with Next.js and TypeScript. It explores how smaller projects can make responsibility, risks, decisions, traceability and current project health visible instead of reducing project work to task tracking alone.
+Can an association trust the advice it receives from an AI assistant when deciding whether to apply for funding?
 
-For me, this is primarily a Quality Engineering project. I use it to develop product thinking, risk-based testing, regression testing, test automation and CI while evolving a real application in small, verifiable steps.
+I created a fictional grant scheme and evaluated a local AI assistant against explicit business rules.
 
-Current areas include:
+The evaluation of app version 0.2 included:
 
-* Multiple saved projects and active project handling
-* Responsibility for tasks, risks and decisions
-* Risk-to-task and decision-to-task traceability
-* Project Health, Attention Needed and Recommended Next Step
-* Status reporting and Markdown export
-* Playwright end-to-end testing
-* GitHub Actions CI
-* Live deployment on Vercel
+- 12 test cases and 36 documented executions.
+- Manual testing, API-driven testing and automated browser testing.
+- 21 passed and 15 failed executions.
+- Four findings observed in all three test rounds.
+- Two findings assessed as high severity.
 
-The current version stores project data locally in the browser using `localStorage`. It is not yet a multi-user application.
+My release recommendation was to hold back the evaluated version.
 
----
+The results apply to the selected test cases and model configuration, not to AI systems in general.
 
-## Evidence Transcriber
+**Technologies:** Python, Ollama, Playwright, structured evaluation and risk-based testing.
 
-[Repository](https://github.com/Zion8a/evidence-transcriber)
+### QA Scout — From observation to evidence
 
-Evidence Transcriber is a Windows-first, local-first transcription project built around an evidence-oriented principle:
+QA Scout is a local web testing prototype I started to explore a question:
 
-**preserve the source and raw model output before correcting or interpreting it.**
+**When is an observation actually a bug?**
 
-The project separates:
+It combines a browser-based scanner, an Edge extension and a local application for investigating observations, recording verification attempts and preparing evidence for human review.
 
-**Source / Original → Raw ASR Transcript → Edited Transcript → future AI Interpretation**
+Building it has given me practical experience with:
 
-The current application provides a packaged Windows workflow from audio import to Swedish transcription, human editing, persistent storage, session reopening and TXT export.
+- Exploratory testing and browser automation.
+- Reproduction and evidence handling.
+- Privacy-aware data collection.
+- Working with coding agents and reviewing their contributions.
+- Keeping automated observations separate from human bug decisions.
 
-The project is particularly focused on:
+The repository is currently private. A demonstration or reviewer access can be discussed on request.
 
-- Local speech recognition with whisper.cpp
-- FFmpeg-based audio preprocessing
-- Preservation of the original source
-- Separation of raw and human-edited transcripts
-- Segment timestamps
-- Persistence and data integrity
-- Failure and recovery behaviour
-- Regression testing of provenance-critical behaviour
-- Verification on the actual Windows target machine
+**Technologies:** TypeScript, Playwright, Node.js, Microsoft Edge and GitHub Actions.
 
-The application is packaged as a Windows desktop application while retaining a local-first architecture.
+### Evidence Transcriber — AI provenance and qualification
 
-This project gives me a practical environment for exploring both Quality Engineering and the additional quality problems that appear when AI becomes a system component.
+[Repository](https://github.com/Zion8a/evidence-transcriber) | [AI qualification experiment](https://github.com/Zion8a/evidence-transcriber/blob/master/docs/ai-native-qualification-eval-0-final-report.md)
 
----
+A Windows transcription application that preserves the original recording, raw machine transcript and human-edited transcript as separate layers.
 
-### QA Career Journey
+A particularly interesting part of this project was a bounded experiment in AI-assisted software qualification.
 
-[Repository](https://github.com/Zion8a/qa-career-journey-v2)
+During an early run, an AI agent claimed that a critical property had been verified without sufficient deterministic evidence. The qualification layer correctly reported it as NOT VERIFIED.
 
-This repository documents the earlier and foundational part of my development in software testing.
+The experiment explores how AI can select and adapt test actions while deterministic test oracles retain authority over critical PASS/FAIL conclusions.
 
-It contains practical work with:
+**Technologies:** TypeScript, Electron, Whisper, FFmpeg and AI-assisted qualification.
 
-* Test design
-* Boundary value analysis and equivalence partitioning
-* Bug reporting
-* Exploratory testing
-* API testing with Postman
-* Newman CLI execution
-* Playwright UI automation
-* Negative scenarios and validation
-* GitHub Actions CI
-* Test documentation
+### Project Compass — Product quality and risk
 
-I keep this repository as part of the portfolio because it shows progression from individual testing techniques toward broader Quality Engineering work.
+[Repository](https://github.com/Zion8a/project-compass) | [Live demo](https://project-compass-seven.vercel.app/) | [Test strategy](https://github.com/Zion8a/project-compass/blob/master/docs/test-strategy.md)
 
----
+A project management MVP focused on purpose, responsibility, risks, decisions and project clarity.
 
-## Supporting QA labs
+I use Compass as a practical environment for learning how product decisions, risk-based testing, regression, automation and continuous integration fit together.
 
-These smaller repositories focus on specific techniques rather than complete products:
+The current MVP stores its data locally in the browser.
 
-* [Playwright UI + CI](https://github.com/Zion8a/playwright-ci-starter) – browser automation, assertions, user flows and CI execution
-* [API Testing with Postman/Newman](https://github.com/Zion8a/api-testing-newman-ci) – API verification, CLI execution and automated reporting
-* [Test Techniques Demo](https://github.com/Zion8a/test-techniques-demo) – equivalence partitioning, boundary value analysis and automated examples
-* [Java for Testers](https://github.com/Zion8a/java-for-testers) – earlier programming exercises connected to testing and automation fundamentals
+**Technologies:** Next.js, TypeScript, Playwright and GitHub Actions.
 
----
+## Testing foundations
 
-## Quick review guide
+| Area | Practical examples |
+|---|---|
+| Test design | [Boundary value analysis and equivalence partitioning](https://github.com/Zion8a/test-techniques-demo) |
+| Java, JUnit and TDD | [Morse converter](https://github.com/Zion8a/testautomatisering-inlamningsuppgift-1-morse) |
+| API testing | [Postman, Newman and CI](https://github.com/Zion8a/api-testing-newman-ci) |
+| UI automation | [Playwright and cross-browser testing](https://github.com/Zion8a/playwright-ci-starter) |
+| AI evaluation design | [AI Quality Lab](https://github.com/Zion8a/ai-quality-lab) |
+| Earlier QA portfolio | [QA Career Journey](https://github.com/Zion8a/qa-career-journey-v2) |
 
-If you only have a few minutes:
+I'm currently developing my skills in Java, JUnit, Selenium, Cucumber, Playwright, API testing, Git and continuous integration.
 
-1. Start with **Project Compass** for my main product and Quality Engineering case.
-2. Open **Evidence Transcriber** for my current work with local AI, provenance, data integrity and verification.
-3. Review **QA Career Journey** to see the testing foundations and progression behind the larger projects.
-4. Use the supporting QA labs for focused examples of Playwright, API testing and test design.
+Alongside my studies, I also gain practical testing experience through crowdtesting assignments.
 
----
+## How I work with AI
 
-## Current tools and technologies
+I use AI tools and coding agents to help explore problems, implement changes, generate test ideas and review technical work.
 
-### Main engineering and QA work
+In my larger projects, my role includes defining scope, designing tests, making product decisions, investigating results and deciding which changes to accept. Coding agents have contributed to implementation, testing and documentation.
 
-* TypeScript
-* Playwright
-* Git / GitHub
-* GitHub Actions
-* Next.js
-* Node.js
+I try to distinguish between what a system claims, what the evidence supports and what still needs to be investigated.
 
-### API and test tooling
+## LIA — 2027
 
-* Postman
-* Newman
+I'm looking for a LIA internship within software testing, Quality Engineering or test automation, preferably in the Stockholm area.
 
-### Local AI and media processing
+My planned internship period is **3 May – 17 December 2027**, with a summer break from 14 June to 15 August.
 
-* whisper.cpp
-* FFmpeg
+I'm especially interested in teams working with:
 
-### Earlier programming foundations
+- Software quality and exploratory testing.
+- Test automation and CI/CD.
+- Product and risk-based Quality Engineering.
+- AI-powered products and AI evaluation.
 
-* Java
-* JUnit
-
-I treat tools as means to solve and verify problems rather than as portfolio goals in themselves.
-
----
-
-## What this portfolio is intended to show
-
-This portfolio documents my development from a software testing student toward broader Quality Engineering work.
-
-The goal is not to present every exercise as a finished product or to suggest that I already know everything I am working toward.
-
-Instead, I want the repositories to provide reviewable evidence of how I am learning to:
-
-* Understand products, users and important risks
-* Design tests around meaningful behaviour
-* Investigate failures and verify fixes
-* Automate important verification
-* Work with persistent data and system state
-* Connect automated testing to CI
-* Build and test software in small, reviewable steps
-* Use AI as an engineering and QA tool while keeping human review and verification explicit
-* Document technical decisions, results, limitations and remaining risks
-
-The progression matters as much as the individual technologies.
-
----
-
-## Background
-
-Before moving into software testing, I worked with sports development, project management, coaching and education.
-
-That experience continues to influence how I approach technical work: understanding the purpose before choosing the solution, identifying risks early, communicating clearly, working systematically with feedback and improving through repeated verification.
-
-I am now combining that experience with software testing, automation, programming and Quality Engineering while studying toward my software testing qualification.
-
----
+I'm looking for an environment where I can learn from experienced colleagues, contribute to meaningful quality work and continue developing my technical skills.
 
 ## Contact
 
+**Johan Larsson**
+
+Stockholm, Sweden
+
 Email: [johan@bergochhav.nu](mailto:johan@bergochhav.nu)
-Location: Stockholm, Sweden
-GitHub: https://github.com/Zion8a
+
+I'm always interested in discussing software quality, test design, AI evaluation and the things our tests don't tell us.
